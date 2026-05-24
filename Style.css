@@ -1,0 +1,164 @@
+ @import url('https://fonts.googleapis.com/css2?family=Linefont:wght@4..1000&family=Mozilla+Headline:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+:root{
+      
+    --primary-color: #7c3aed;
+    --primary-color-dark: #5b21b6;
+
+    --secondary-color: #ffffff;
+    --background-color: #f8fafc;
+ 
+    --accent-color: #ef4444;
+    --success-color: #22c55e;
+    --warning-color: #f59e0b;
+  
+    --text-color: #0f172a;
+    --text-light-color: #64748b;
+ 
+    --border-color: #e2e8f0;
+    --shadow-color: rgba(0, 0, 0, 0.08);
+     --hover-color: #1100ff;
+    --font-family: 'Poppins', sans-serif;
+ 
+    --padding-sm: 8px;
+    --padding-md: 16px;
+    --padding-lg: 24px;
+ 
+    --transition-speed: 0.3s ease;
+}
+
+body{
+    font-family: var(--font-family);
+    color: var(--primary-color);
+}
+
+h1{
+  font-size: 2 rem;
+}
+
+h2{
+  font-size: 1.5 rem;
+}
+
+h3{
+   font-size: 0.5rem;
+}
+
+p{
+  font-family: 'poppins', sans-serif;
+  font-size: 2 rem;
+  color: var(--primary-color);
+  line-height: 1.6 rem;
+}
+
+a{
+  text-decoration: none;
+  display: inline-block;
+}
+ 
+.small-bold-text{
+  font-size: 1 rem;
+  font-weight: 700;
+}
+
+.container{
+  max-width: 1180px;
+  margin-top: 0;
+  margin-inline: 0 auto;
+  padding: var(--padding-lg);
+  display: inline block;
+}
+
+.top-banner{
+  background-color: #111b1f ;
+   text-align: center ;
+   background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.banner-text{
+  color:  rgb(255, 0, 0)  ;
+  padding :10x; ;
+  text-align: center; 
+}
+
+ul{
+  list-style: none;
+}
+.flex{
+  Display: flex;
+  text-align: center;
+  
+}
+ 
+img{
+  width: 70px;
+  height: 70px;
+  border-radius: 50px;
+}
+
+ 
+
+.main-nav{
+  margin-top: 3px;
+  margin-bottom: 0%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links{
+  justify-content: end;
+  flex-basis: 730px;
+  gap: 35px;
+}
+.nav-links ul{
+ justify-content: end;
+  gap: 20x;
+}
+
+ 
+.hover-links:hover{
+  color:  var(--hover-color);
+  transition: 0.5s ease;
+}
+
+.primary-button {
+  background-color: var(--primary-color);
+  border-radius: 4px;
+  font-weight: 500px;
+  color: var(--secondary-color) !important;
+  padding: var(--padding-sm) var(--padding-md);
+  
+}
+.primary-button:hover {
+  background-color: var(--primary-color-dark);
+  transition: var(--transition-speed);
+}
+.secondary-button {
+ color: var(--primary-color);
+ border: 2px solid var(--primary-color);
+  border-radius: 4px;
+  font-weight: 500px;
+  padding: var(--padding-sm) var(--padding-md);
+}
+.secondary-button:hover {
+  background-color: var(--primary-color-dark);
+  transition: var(--transition-speed);
+}
+.header-right-image{
+  width: 500px;
+  height: auto;
+}
+
+.section-header{
+  text-align: center;
+  gap: 150px;
+}
+ 
